@@ -1,3 +1,4 @@
 # PERTINENT INFORMATION 
-|VENDING MACHINE NAME|URL|FUNCTIONS|PRINCIPLE|MECHANICAL COMPONENTS|EIECTRONIC COMPONENTS|IMAGES|
-|--------------------|---|--------|----------|---------------------|---------------------|------|
+|VENDING MACHINE NAME|FUNCTIONS|PRINCIPLE|MECHANICAL COMPONENTS|EIECTRONIC COMPONENTS|IMAGES|URL|
+|--------------------|---------|----------|---------------------|---------------------|------|---|
+|Coffee vending machine|it dispenses hot coffee &other coffee beverages|
