@@ -1,0 +1,4 @@
+# Automatic vending machine 
+|Sl.No | Name |Mechanical Components or parts used |Electronics Components or parts used | Working principle identified | Links | 
+|------|------|------------------------------------|-------------------------------------|------------------------------|-------|
+|1.    |DIY Vending Machine | 8mm thick MDF board, rail system, helical coil, aluminum plate, buttons | DC-DC LM2596 Buck Converter, 16×2 LCD, 360 Degree Continuous Servo Motor, Stepper Motor NEMA 17, A4988 Stepper Motor Driver, IR Proximity Sensor, Buttons, Micro Limit Switch, Arduino Board. | The DS04-NFC continuous rotation servo motors are powered with 5V and controlled via PWM signals coming from the Arduino board, while the stepper motors are controlled via the A4988 drivers. | https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/ |
