@@ -39,7 +39,7 @@
 ![image](https://user-images.githubusercontent.com/105208992/169707795-bf48e942-9faa-43b2-b96a-9bc63f843988.png)|Dispensing through conveyor belt 
 ![image](https://user-images.githubusercontent.com/105208992/169707904-bc50a1b6-2ece-4df4-ac98-1921a34332e4.png)|Dispensing by lifting the stack |Dispensing through pushing mechanism 
 ![WhatsApp Image 2022-05-17 at 4 20 48 PM](https://user-images.githubusercontent.com/105208992/169708721-546da371-9267-420c-9c3c-65dd6e2229d1.jpeg)
-|
+|7|Alert when the stack is empty|alert with voice message|alert by short message service|Buzzer|display alert message|8|Output message|Display|Voice message|Buzzer|_|9|Coin sensing|Ir sensor|Ultrasonic sensor|Electromagnetic sensors|Light sensor|10|Coin storage|Sorted coin stack collection|Coin collecting tray|Sorting and collecting tray|Coin sorting machine|
 
 
 
