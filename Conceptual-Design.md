@@ -23,7 +23,7 @@
 |*|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|---------|------|------|------|------|
 |1| Sense Number of Masks|Counting based on spring rotation 
-(![spring](https://user-images.githubusercontent.com/105208992/169706190-f98cc5cf-bcfd-441e-a9d8-13efcaa04419.jpg))|Counting based on valid inputs 
+![spring](https://user-images.githubusercontent.com/105208992/169706190-f98cc5cf-bcfd-441e-a9d8-13efcaa04419.jpg)|Counting based on valid inputs 
 ![touchscreen](https://user-images.githubusercontent.com/105208992/169706252-bd8627be-f83b-49a7-b3bf-179c7bfd0387.jpg)|Based on IR detection 
 ![image](https://user-images.githubusercontent.com/105208992/169707262-1e236659-71a7-4ccb-aae6-f06b0e001df0.png)
 |-|2|Storage of Mask|Storing in springs 
