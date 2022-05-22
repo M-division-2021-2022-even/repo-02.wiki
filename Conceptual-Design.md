@@ -23,9 +23,10 @@
 |*|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|---------|------|------|------|------|
 |1| Sense Number of Masks|Counting based on spring rotation 
-![spring](https://user-images.githubusercontent.com/105208992/169706190-f98cc5cf-bcfd-441e-a9d8-13efcaa04419.jpg)||Counting based on valid inputs 
-![touchscreen](https://user-images.githubusercontent.com/105208992/169706252-bd8627be-f83b-49a7-b3bf-179c7bfd0387.jpg)|Based on IR detection||
-|2|Storage of Mask|Storing in springs 
+![spring](https://user-images.githubusercontent.com/105208992/169706190-f98cc5cf-bcfd-441e-a9d8-13efcaa04419.jpg)|Counting based on valid inputs 
+![touchscreen](https://user-images.githubusercontent.com/105208992/169706252-bd8627be-f83b-49a7-b3bf-179c7bfd0387.jpg)|Based on IR detection 
+![image](https://user-images.githubusercontent.com/105208992/169707262-1e236659-71a7-4ccb-aae6-f06b0e001df0.png)
+|-|2|Storage of Mask|Storing in springs 
 ![image](https://user-images.githubusercontent.com/105208992/169706438-ad80f1f0-97e1-4bdc-9a53-287f8e698e0a.png)|Storing on conveyar belt 
 ![image](https://user-images.githubusercontent.com/105208992/169706468-de8221c9-00ee-4e6c-9e86-039aa3c77dac.png)|Storing in Tray 
 ![image](https://user-images.githubusercontent.com/105208992/169706596-49bdd00e-d063-4665-8369-ce20bd35c8c1.png)|-|3|Check the availability |Logical Means 
@@ -33,6 +34,16 @@
 ![buttons](https://user-images.githubusercontent.com/105208992/169706716-95bac594-9ad4-4ab1-a8cf-07db77ac5463.jpg)|By voice command 
 ![image](https://user-images.githubusercontent.com/105208992/169706772-cd388b40-9e71-4db7-803b-70e36bbfbde5.png)|Through Touchscreen 
 ![image](https://user-images.githubusercontent.com/105208992/169706843-8357dfda-18f1-469a-9226-a5c62acd6de5.png)|By Motion Gestures 
+![image](https://user-images.githubusercontent.com/105208992/169707363-c8438d19-76fa-444e-81a1-3c118a07ff7f.png)|5|Process the input|Logical Means 
+![image](https://user-images.githubusercontent.com/105208992/169707448-0cdda3d9-0a09-4ead-b73c-e3a57f8d6f71.png)|-|-|-|6|Dispense Mask|Spring Dispensing 
+![image](https://user-images.githubusercontent.com/105208992/169707795-bf48e942-9faa-43b2-b96a-9bc63f843988.png)|Dispensing through conveyor belt 
+![image](https://user-images.githubusercontent.com/105208992/169707904-bc50a1b6-2ece-4df4-ac98-1921a34332e4.png)|Dispensing by lifting the stack |Dispensing through pushing mechanism 
+![WhatsApp Image 2022-05-17 at 4 20 48 PM](https://user-images.githubusercontent.com/105208992/169708721-546da371-9267-420c-9c3c-65dd6e2229d1.jpeg)
+|
+
+
+
+
 
 
 
