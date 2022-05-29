@@ -55,7 +55,33 @@
 |cost|8|Dateum|--|-|-|+|
 |Portability|7|Dateum|0|0|0|0|
   
-
+ ### Justifications for scores given
+|Design No.|Objectives|Score Alloted| Justification For the score|
+|----------|----------|-------------|----------------------------|
+|1|Easy to use|0|Dateum|
+| |Mentaining/Handling|0|Dateum|
+| |Cost|0|Dateum|
+| |Portability|0|Dateum|
+| | | | |
+|2|Easy to use|
+| |Mentaining/Handling|
+| |Cost|
+| |Portability|
+| | | | |
+|3|Easy to use|
+| |Mentaining/Handling|
+| |Cost|
+| |Portability|
+| | | | |
+|4|Easy to use|
+| |Mentaining/Handling|
+| |Cost|
+| |Portability|
+| | | | |
+|5|Easy to use|
+| |Mentaining/Handling|
+| |Cost|
+| |Portability|
 
 
 
