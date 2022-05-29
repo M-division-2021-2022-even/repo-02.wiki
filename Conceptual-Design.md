@@ -28,16 +28,20 @@
 |4|Accept the input|By key inputs ![buttons](https://user-images.githubusercontent.com/105208992/169706716-95bac594-9ad4-4ab1-a8cf-07db77ac5463.jpg)|By voice command ![image](https://user-images.githubusercontent.com/105208992/169706772-cd388b40-9e71-4db7-803b-70e36bbfbde5.png)|Through Touchscreen ![image](https://user-images.githubusercontent.com/105208992/169706843-8357dfda-18f1-469a-9226-a5c62acd6de5.png)|By Motion Gestures![image](https://user-images.githubusercontent.com/105208992/169780959-25bdb6d0-2c2c-4ca9-a814-e92f79f54b84.png)|
 |5|Process the input|Logical Means ![image](https://user-images.githubusercontent.com/105208992/169707448-0cdda3d9-0a09-4ead-b73c-e3a57f8d6f71.png)|
 |6|Dispense Mask|Spring Dispensing ![image](https://user-images.githubusercontent.com/105208992/169707795-bf48e942-9faa-43b2-b96a-9bc63f843988.png)|Dispensing through conveyor belt ![image](https://user-images.githubusercontent.com/105208992/169707904-bc50a1b6-2ece-4df4-ac98-1921a34332e4.png)|Dispensing by lifting the stack |Dispensing through pushing mechanism ![WhatsApp Image 2022-05-17 at 4 20 48 PM](https://user-images.githubusercontent.com/105208992/169708721-546da371-9267-420c-9c3c-65dd6e2229d1.jpeg)
-|7|Alert when the stack is empty|alert with voice message![image](https://user-images.githubusercontent.com/105208992/169781285-209f2f88-66ed-4961-94e2-4ac24ddf6e66.png)|alert by short message service ![image](https://user-images.githubusercontent.com/105208992/169781493-50849e9b-b094-42fa-aaf6-dea4047dc4fd.png)|Buzzer![buzzer](https://user-images.githubusercontent.com/105208992/169781604-9fae7294-4a34-4294-8989-0bf26605cd63.jpg)|display alert message|8|Output message|Display|Voice message|Buzzer|_|9|Coin sensing|Ir sensor|Ultrasonic sensor|Electromagnetic sensors|Light sensor|10|Coin storage|Sorted coin stack collection|Coin collecting tray|Sorting and collecting tray|Coin sorting machine|
-|8|Output message|Display           |voice message     |buzzer       |
-|9|coin sensing|Ir sensors          |Ultrasonic sensor        |Electromagnetic sensor           |Light sensors                   |          
-|10|coin storage|sorted coin stack collection      |Coin collecting tray       |sorting and collecting tray|coin sorting machine      |
+|7|Alert when the stack is empty|alert with voice message![image](https://user-images.githubusercontent.com/105208992/169781285-209f2f88-66ed-4961-94e2-4ac24ddf6e66.png)|alert by short message service ![image](https://user-images.githubusercontent.com/105208992/169781493-50849e9b-b094-42fa-aaf6-dea4047dc4fd.png)|Buzzer![buzzer](https://user-images.githubusercontent.com/105208992/169781604-9fae7294-4a34-4294-8989-0bf26605cd63.jpg)|display alert message ![image](https://user-images.githubusercontent.com/105208992/170855410-dc9c3ab9-6775-44f1-a915-c845cefe0f87.png)
+|8|Output message|Display![image](https://user-images.githubusercontent.com/105208992/170855272-42e63720-da88-4653-b444-18e5e5b3ee2c.png)|Voice message ![image](https://user-images.githubusercontent.com/105208992/170855291-508f6d4d-9941-43ef-9447-88dd4f300073.png)|Buzzer![image](https://user-images.githubusercontent.com/105208992/170855383-c3165427-8706-4f8b-9abb-ce209a995303.png)|_
+|9|Coin sensing|Ir sensor![image](https://user-images.githubusercontent.com/105208992/170855453-9c86ce29-a2c7-40d3-98e7-e5f117767456.png)|Ultrasonic sensor ![image](https://user-images.githubusercontent.com/105208992/170855463-8480aa59-921c-4401-b147-bc97bf014326.png)|Electromagnetic sensors![image](https://user-images.githubusercontent.com/105208992/170855476-0a362687-2ab1-45e1-b8bb-1fd8c038dd77.png)|Light sensor![image](https://user-images.githubusercontent.com/105208992/170855495-1149c4d4-69a9-46a9-8e40-2a60da02ee93.png)
+|10|Coin storage|Sorted coin stack collection![image](https://user-images.githubusercontent.com/105208992/170855530-9f8f8719-b488-458b-bfe2-d376bb1fb9f4.png)|Coin collecting tray![image](https://user-images.githubusercontent.com/105208992/170855622-21a12085-61a7-4b1f-a7bd-8014a407c6db.png)|Sorting and collecting tray ![image](https://user-images.githubusercontent.com/105208992/170855567-1eb37e11-f7f1-440a-9001-3fd3e0fffbf5.png)|Coin sorting machine ![image](https://user-images.githubusercontent.com/105208992/170855651-4c1c7d8f-6ea9-477d-8a00-acc8650f279b.png)|
 
-
-
-
-
-
+## Concept Generation 
+### Concept 1 
+     Fig. 1
+### Concept 2
+    Fig. 2
+### Concept 3
+    Fig.3
+### Concept 4
+    Fig. 4
 
 
 
