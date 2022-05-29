@@ -63,25 +63,25 @@
 | |Cost|0|Dateum|
 | |Portability|0|Dateum|
 | | | | |
-|2|Easy to use|
-| |Mentaining/Handling|
-| |Cost|
-| |Portability|
+|2|Easy to use|8|Voice accesing|
+| |Mentaining/Handling|8|Refilling is less complicated, horizontal placing|
+| |Cost|-16| 3* actuators|
+| |Portability|0|Same as that of design 1|
 | | | | |
-|3|Easy to use|
-| |Mentaining/Handling|
-| |Cost|
-| |Portability|
+|3|Easy to use|8|Motion gestures|
+| |Mentaining/Handling|8|Refilling is less complicated, horizontal placing|
+| |Cost|-8|2* Actuators are used|
+| |Portability|0|Same as that of design 1|
 | | | | |
-|4|Easy to use|
-| |Mentaining/Handling|
-| |Cost|
-| |Portability|
+|4|Easy to use|8|Touch screen|
+| |Mentaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
+| |Cost|-8|2* Actuators are used|
+| |Portability|7|Stack is not much disturbed|
 | | | | |
-|5|Easy to use|
-| |Mentaining/Handling|
-| |Cost|
-| |Portability|
+|5|Easy to use|0|Button Input|
+| |Mentaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
+| |Cost|8| Fewer actuators used than 1st-design|
+| |Portability|7|Stack is not much disturbed|
 
 
 
