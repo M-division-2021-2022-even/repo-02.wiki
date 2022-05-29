@@ -42,9 +42,19 @@
     Fig.3
 ### Concept 4
     Fig. 4
+### Concept 5
+    Fig. 5
 
 
 
+### Pugh Chart
+|Design Objective|Weights|Design 1|Design 2|Design 3|Design 4|Design 5|
+|----------------|-------|--------|--------|--------|--------|--------|
+|Easy to use|8|Dateum|+|+|+|+|
+|Maintaning/Handling|8|Dateum|+|+|++|++|
+|cost|8|Dateum|--|-|-|+|
+|Portability|7|Dateum|0|0|0|0|
+  
 
 
 
