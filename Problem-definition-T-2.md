@@ -38,6 +38,7 @@ decided to have an organized mask vending machine
 |2|Machine should be portable|
 |3|Machine should be easy to use|
 |4|Machine should be user friendly |
+|5|The masks stored in the machine must be easy to handle|
 
 ### Problem definition 1.1:-
  Design a vending machine, which can automatically vend masks, it should be portable and user-friendly.
