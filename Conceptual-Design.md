@@ -56,7 +56,7 @@
 |Design Objective|Weights|Design 1|Design 2|Design 3|Design 4|Design 5|
 |----------------|-------|--------|--------|--------|--------|--------|
 |Easy to use|8|Dateum|+|+|+|+|
-|Maintaning/Handling|8|Dateum|+|+|++|++|
+|Maintaining/Handling|8|Dateum|+|+|++|++|
 |cost|8|Dateum|--|-|-|+|
 |Portability|7|Dateum|0|0|0|0|
   
@@ -64,27 +64,27 @@
 |Design No.|Objectives|Score Alloted| Justification For the score|
 |----------|----------|-------------|----------------------------|
 |1|Easy to use|0|Dateum|
-| |Mentaining/Handling|0|Dateum|
+| |Maintaining/Handling|0|Dateum|
 | |Cost|0|Dateum|
 | |Portability|0|Dateum|
 | | | | |
-|2|Easy to use|8|Voice accesing|
-| |Mentaining/Handling|8|Refilling is less complicated, horizontal placing|
+|2|Easy to use|8|Voice accessing|
+| |Maintaining/Handling|8|Refilling is less complicated, horizontal placing|
 | |Cost|-16| 3* actuators|
 | |Portability|0|Same as that of design 1|
 | | | | |
 |3|Easy to use|8|Motion gestures|
-| |Mentaining/Handling|8|Refilling is less complicated, horizontal placing|
+| |Maintaining/Handling|8|Refilling is less complicated, horizontal placing|
 | |Cost|-8|2* Actuators are used|
 | |Portability|0|Same as that of design 1|
 | | | | |
 |4|Easy to use|8|Touch screen|
-| |Mentaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
+| |Maintaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
 | |Cost|-8|2* Actuators are used|
 | |Portability|7|Stack is not much disturbed|
 | | | | |
 |5|Easy to use|0|Button Input|
-| |Mentaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
+| |Maintaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
 | |Cost|8| Fewer actuators used than 1st-design|
 | |Portability|7|Stack is not much disturbed|
 
