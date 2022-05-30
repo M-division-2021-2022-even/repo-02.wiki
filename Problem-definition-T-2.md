@@ -20,6 +20,9 @@ decided to have an organized mask vending machine
 |11|Where will be machine used|Offices and Hospitals|Objective|
 |12|How many masks should the machine vend|as many user inputs|Function|
 |13|At what height machine should be placed|3ft|Constraint|
+|14|Should the machine accept the coin?|Yes|Function|
+|15|How will the machine sense the coin?|By built in sensor|Function|
+|16|How do you want the system to store the mask?|The masks must be easy to handle |Objective|
 
 ## 1.2 Basic Survey and requirements
 
