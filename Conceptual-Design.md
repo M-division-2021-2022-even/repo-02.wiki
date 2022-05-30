@@ -35,6 +35,7 @@
 
 ## Concept Generation 
 ### Concept 1
+![WhatsApp Image 2022-05-30 at 12 22 00 PM](https://user-images.githubusercontent.com/105208992/170934012-a729b55e-0cef-4ad9-8022-f5f5a35e1a85.jpeg)
     fig. 2
 
 ### Concept 2
