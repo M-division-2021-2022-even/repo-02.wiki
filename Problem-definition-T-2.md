@@ -62,6 +62,6 @@ Design a vending machine, which can automatically vend masks, it should be porta
 
  
 ### problem definition 1.3:-
-Design a vending machine, which can automatically vend masks, it should be portable, user-friendly and easy to use. The machine must not exceed 4 cubic feet in volume, it should be able to store about 30-50 masks per refill. The cost must not exceed 5000 Rs and it must be placed at a height of 3 feet from the ground. The machine should be able to vend different kinds of provided masks, it should give an alert sign when the stack of the mask is empty. The machine should be able to vend the exact number of masks the user inputs.
+Design a vending machine, which can take input from the users for the type of mask and number of masks, and automatically vend masks of three different types, Surgical, N-95, and Company masks. it should be portable, user-friendly, and easy to use. The machine must not exceed 4 cubic feet in volume, it should be able to store about 30-50 masks per refill. The cost must not exceed 5000 Rs and it must be placed at a height of 3 feet from the ground. it should take coin inputs and sort them and store them separately, and it should display a greeting message. it should give an alert sign when the stack of the mask is empty. The machine should be able to vend the exact number of masks the user inputs.
 
 
