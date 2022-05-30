@@ -14,12 +14,15 @@
 |10|Detecting the coins |
 ## 2.2 Function Tree 
 ![image](https://user-images.githubusercontent.com/105208992/169705794-cae6508b-f144-42b3-980d-cfa09c0f1227.png)
-## 2.3 Sub Systems Identified 
+## 2.3 Function clustering 
+![Screenshot (5)](https://user-images.githubusercontent.com/105208992/170940263-69a893c0-632c-4127-9270-ed7e97acf5a6.png)
+
+## 2.4 Sub Systems Identified 
 1. Mask Handling Unit 
 2. Coin Handling Unit 
 3. Processing Unit
 4. Alert unit 
-## Establishing Means - Morphological Chart 
+## 2.5 Establishing Means - Morphological Chart 
 |*|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|---------|------|------|------|------|
 |1| Sense Number of Masks|Counting based on spring rotation ![spring](https://user-images.githubusercontent.com/105208992/169706190-f98cc5cf-bcfd-441e-a9d8-13efcaa04419.jpg)|Counting based on valid inputs ![touchscreen](https://user-images.githubusercontent.com/105208992/169706252-bd8627be-f83b-49a7-b3bf-179c7bfd0387.jpg)|Based on IR detection ![image](https://user-images.githubusercontent.com/105208992/169707262-1e236659-71a7-4ccb-aae6-f06b0e001df0.png)
@@ -33,7 +36,7 @@
 |9|Coin sensing|Ir sensor![image](https://user-images.githubusercontent.com/105208992/170855453-9c86ce29-a2c7-40d3-98e7-e5f117767456.png)|Ultrasonic sensor ![image](https://user-images.githubusercontent.com/105208992/170855463-8480aa59-921c-4401-b147-bc97bf014326.png)|Electromagnetic sensors![image](https://user-images.githubusercontent.com/105208992/170855476-0a362687-2ab1-45e1-b8bb-1fd8c038dd77.png)|Light sensor![image](https://user-images.githubusercontent.com/105208992/170855495-1149c4d4-69a9-46a9-8e40-2a60da02ee93.png)
 |10|Coin storage|Sorted coin stack collection![image](https://user-images.githubusercontent.com/105208992/170855530-9f8f8719-b488-458b-bfe2-d376bb1fb9f4.png)|Coin collecting tray![image](https://user-images.githubusercontent.com/105208992/170855622-21a12085-61a7-4b1f-a7bd-8014a407c6db.png)|Sorting and collecting tray ![image](https://user-images.githubusercontent.com/105208992/170855567-1eb37e11-f7f1-440a-9001-3fd3e0fffbf5.png)|Coin sorting machine ![image](https://user-images.githubusercontent.com/104886891/170883299-c0b57cfe-c415-4ef6-a4ea-95e0b1ce9b6c.png)|
 
-## Concept Generation 
+## 2.6 Concept Generation 
 ### Concept 1
 ![WhatsApp Image 2022-05-30 at 12 22 00 PM](https://user-images.githubusercontent.com/105208992/170934012-a729b55e-0cef-4ad9-8022-f5f5a35e1a85.jpeg)
     fig. 2
@@ -57,7 +60,7 @@
 
 
 
-### Pugh Chart
+### 2.7 Pugh Chart
 |Design Objective|Weights|Design 1|Design 2|Design 3|Design 4|Design 5|
 |----------------|-------|--------|--------|--------|--------|--------|
 |Easy to use|8|Dateum|+|+|+|+|
