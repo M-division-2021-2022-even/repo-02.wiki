@@ -43,9 +43,13 @@
 ![20220530_004647](https://user-images.githubusercontent.com/104886891/170918627-443e2c4e-3a18-4338-b809-bc93b4c7869e.jpg)
 
 ### Concept 3
-    Fig.3
+    
+![design](https://user-images.githubusercontent.com/104886891/170938911-a6e82054-71c6-4496-acb2-b8a907f8adc4.jpeg)
+
 ### Concept 4
-    Fig. 4
+   
+![IMG-20220529-WA0000](https://user-images.githubusercontent.com/104886891/170939607-acb57cfc-ef3f-4499-af10-eb2ee669bce3.jpg)
+
 ### Concept 5
     
 ![20220530_004558](https://user-images.githubusercontent.com/104886891/170918561-ce60874b-715f-4780-b6d4-84a1afc05ddd.jpg)
