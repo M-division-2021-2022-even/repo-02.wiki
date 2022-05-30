@@ -34,16 +34,21 @@
 |10|Coin storage|Sorted coin stack collection![image](https://user-images.githubusercontent.com/105208992/170855530-9f8f8719-b488-458b-bfe2-d376bb1fb9f4.png)|Coin collecting tray![image](https://user-images.githubusercontent.com/105208992/170855622-21a12085-61a7-4b1f-a7bd-8014a407c6db.png)|Sorting and collecting tray ![image](https://user-images.githubusercontent.com/105208992/170855567-1eb37e11-f7f1-440a-9001-3fd3e0fffbf5.png)|Coin sorting machine ![image](https://user-images.githubusercontent.com/104886891/170883299-c0b57cfe-c415-4ef6-a4ea-95e0b1ce9b6c.png)|
 
 ## Concept Generation 
-### Concept 1 
-     Fig. 1
+### Concept 1
+    fig. 2
+
 ### Concept 2
-    Fig. 2
+    
+![20220530_004647](https://user-images.githubusercontent.com/104886891/170918627-443e2c4e-3a18-4338-b809-bc93b4c7869e.jpg)
+
 ### Concept 3
     Fig.3
 ### Concept 4
     Fig. 4
 ### Concept 5
-    Fig. 5
+    
+![20220530_004558](https://user-images.githubusercontent.com/104886891/170918561-ce60874b-715f-4780-b6d4-84a1afc05ddd.jpg)
+
 
 
 
