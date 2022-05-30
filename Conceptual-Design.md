@@ -20,8 +20,7 @@
 ## 2.4 Sub Systems Identified 
 1. Mask Handling Unit 
 2. Coin Handling Unit 
-3. Processing Unit
-4. Alert unit 
+3. Indication Unit  
 ## 2.5 Establishing Means - Morphological Chart 
 |*|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|---------|------|------|------|------|
