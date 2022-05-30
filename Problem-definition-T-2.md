@@ -34,9 +34,10 @@ decided to have an organized mask vending machine
 ## 1.3 Identifying client's objectives
 |SI.NO|Objectives|
 |-----|----------|
-|1|machine should be automatic|
+|1|Machine should be automatic|
 |2|Machine should be portable|
 |3|Machine should be easy to use|
+|4|Machine should be user friendly |
 
 ### Problem definition 1.1:-
  Design a vending machine, which can automatically vend masks, it should be portable and user-friendly.
@@ -45,8 +46,9 @@ decided to have an organized mask vending machine
 |SI.NO|Constraints|
 |-----|-----------|
 |1|It should store 30-50 masks|
-|2|Cost of the machine should be under rs 5000|
+|2|Cost of the machine should be under Rs.5000|
 |3|Machine should be placed at a height of 3ft|
+|4|The dimensions of the machine must be 1.5 ft*1.5 ft*1.5 ft|
 
 ### problem definition 1.2:-
 Design a vending machine, which can automatically vend masks, it should be portable and user-friendly. The machine must not exceed 4 cubic feet, it should be able to store about 30-50 masks per refill. The cost must not exceed 5000 Rs and it must be placed at a height of 3 feet from the ground.
@@ -58,7 +60,8 @@ Design a vending machine, which can automatically vend masks, it should be porta
 |2|It should alert when the stack of masks is empty|
 |3|It should vend as many masks as user inputs|
 
+ 
 ### problem definition 1.3:-
-Design a vending machine, which can automatically vend masks, it should be portable and user-friendly. The machine must not exceed 4 cubic feet, it should be able to store about 30-50 masks per refill. The cost must not exceed 5000 Rs and it must be placed at a height of 3 feet from the ground. The machine should be able to vend different kinds of provided masks, it should give an alert sign when the stack of the mask is empty. The machine should be able to vend the exact number of masks the user inputs.
+Design a vending machine, which can automatically vend masks, it should be portable, user-friendly and easy to use. The machine must not exceed 4 cubic feet in volume, it should be able to store about 30-50 masks per refill. The cost must not exceed 5000 Rs and it must be placed at a height of 3 feet from the ground. The machine should be able to vend different kinds of provided masks, it should give an alert sign when the stack of the mask is empty. The machine should be able to vend the exact number of masks the user inputs.
 
 
