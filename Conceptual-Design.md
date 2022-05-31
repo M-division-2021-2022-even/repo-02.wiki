@@ -64,38 +64,74 @@
 ### 2.7 Pugh Chart
 |Design Objective|Weights|Design 1|Design 2|Design 3|Design 4|Design 5|
 |----------------|-------|--------|--------|--------|--------|--------|
-|Easy to use|8|Dateum|+|+|+|+|
-|Maintaining/Handling|8|Dateum|+|+|++|++|
-|cost|8|Dateum|--|-|-|+|
-|Portability|7|Dateum|0|0|0|0|
-  
+|Machine should be user friendly|8|Dateum|+|+|+|+|
+|storing/refilling mechanism should be easy|8|Dateum|+|+|++|++|
+|Machine should be built for public use|8|Dateum|0|0|0|0|
+|Portability|7|Dateum|0|0|+|+|
+|free mask vending|9|Dateum|0|0|0|0|
+|Machine should be automatic|8|Dateum|0|0|0|0|
+|Machine will be used in offices and hospitals|6|Dateum|0|0|0|0| 
+|total| |0|16|16|31|31|
  ### Justifications for scores given
 |Design No.|Objectives|Score Alloted| Justification For the score|
 |----------|----------|-------------|----------------------------|
-|1|Easy to use|0|Dateum|
-| |Maintaining/Handling|0|Dateum|
-| |Cost|0|Dateum|
+|1|Machine should be user friendly|0|Dateum|
+| |storing/refilling mechanism should be easy|0|Dateum|
+| |Machine should be built for public use|0|Dateum|
 | |Portability|0|Dateum|
+| |free mask vending|0|Dateum|
+| |Machine should be automatic|0|Dateum|
+| |Machine will be used in offices and hospitals|0|Dateum|
 | | | | |
-|2|Easy to use|8|Voice accessing|
-| |Maintaining/Handling|8|Refilling is less complicated, horizontal placing|
-| |Cost|-16| 3* actuators|
+|2|Machine should be user friendly|8|Voice accessing|
+| |storing/refilling mechanism should be easy|8|Refilling is less complicated, horizontal placing|
+| |Machine should be built for public use|0|similar to design_1|
 | |Portability|0|Same as that of design 1|
+| |free mask vending|0|similar to design_1|
+| |Machine should be automatic|0|similar to design_1|
+| |Machine will be used in offices and hospitals|0|similar to design_1|
 | | | | |
-|3|Easy to use|8|Motion gestures|
-| |Maintaining/Handling|8|Refilling is less complicated, horizontal placing|
-| |Cost|-8|2* Actuators are used|
+|3|Machine should be user-friendly |8|Motion gestures|
+| |storing/refilling mechanism should be easy|8|Refilling is less complicated, horizontal placing|
+| |Machine should be built for public use|0|similar to design_1|
 | |Portability|0|Same as that of design 1|
+| |free mask vending|0|similar to design_1|
+| |Machine should be automatic|0|similar to design_1|
+| |Machine will be used in offices and hospitals|0|similar to design_1|
 | | | | |
-|4|Easy to use|8|Touch screen|
-| |Maintaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
-| |Cost|-8|2* Actuators are used|
+|4|Machine should be user friendly|8|Touch screen|
+| |storing/refilling mechanism should be easy|16|vertical refilling Easy when compared with horizontal placing|
+| |Machine should be built for public use|0|similar to design_1|
 | |Portability|7|Stack is not much disturbed|
+| |free mask vending|0|similar to design_1|
+| |Machine should be automatic|0|similar to design_1|
+| |Machine will be used in offices and hospitals|0|similar to design_1|
 | | | | |
-|5|Easy to use|0|Button Input|
-| |Maintaining/Handling|16|vertical refilling Easy when compared with horizontal placing|
-| |Cost|8| Fewer actuators used than 1st-design|
+|5|Machine should be user friendly|8|Button Input|
+| |storing/refilling mechanism should be easy|16|vertical refilling Easy when compared with horizontal placing|
+| |Machine should be built for public use|0|similar to design_1|
 | |Portability|7|Stack is not much disturbed|
+| |free mask vending|0|similar to design_1|
+| |Machine should be automatic|0|similar to design_1|
+| |Machine will be used in offices and hospitals|0|similar to design_1|
+### Interaction details
+|Mask Handling Unit|Coin Handling Unit|Input output indications|
+|------------------|------------------|------------------------|
+|Spatial| | |
+|Data|Yes|Yes|
+|Material| | |
+
+|Coin Handling Unit|Mask Handling Unit|Input output indications|
+|------------------|------------------|------------------------|
+|Spatial| | |
+|Data|Yes|Yes|
+|Material| | |
+
+|Input output indications|Mask Handling Unit|Coin Handling Unit|
+|------------------|------------------|------------------------|
+|Spatial| | |
+|Data|Yes|Yes|
+|Material| | |
 
 
 
