@@ -8,21 +8,22 @@ decided to have an organized mask vending machine
 |Si.No|Questions|Answers|objectives/functions/constraints|
 |-----|---------|-------|-------------------------------|
 |1|What is the budget|5000rs|Constraint|
-|2|What kind of vending machine|Mask vending machine|Objective|
-|3|Working|Automatic|Function|
-|4|Weight of machine|Handy|Objective|
-|5|Personal use or Public use|Public use|Objective|
-|6|Where will be machine placed|Near reception|Objective|
-|7|Max capacity|30|Constrinat|
-|8|Alert after the stack of the mask is empty|Yes|Function|
-|9|Mask vending should be paid or free|it should be free|Function|
-|10|What kind of masks|N95/Surgical masks/ company masks|Function|
-|11|Where will be machine used|Offices and Hospitals|Objective|
-|12|How many masks should the machine vend|as many user inputs|Function|
-|13|At what height machine should be placed|3ft|Constraint|
-|14|Should the machine accept the coin?|Yes|Function|
-|15|How will the machine sense the coin?|By built in sensor|Function|
+|2|What should be the size of the machine?|1.5ft*1.5ft*1.5ft|Constraint|
+|3|What kind of vending machine|Mask vending machine|Objective|
+|4|Would you prefer an automatic or semi-automatic machine?|Automatic|Objectives|
+|5|what should be the Weight of the machine|It must be potrtable|Objective|
+|6|vending machine should be made for Personal use or Public use|Public use|Objective|
+|7|Where will be machine placed|Near reception/lobby|Objective|
+|8|How many masks should the machine store?|30|Constrinat|
+|9|Would you like to receive an alert after the mask is dispenced?|Yes|Function|
+|10|Mask vending should be paid or free|it should be free|Function|
+|11|What kind of masks|N95/Surgical masks/ company masks|Function|
+|12|Where will be machine used|Offices and Hospitals|Objective|
+|13|How many masks should the machine vend|as many user inputs|Function|
+|14|At what height machine should be placed|3ft|Constraint|
+|15|Should the machine accept the coin?|Yes|Function|
 |16|How do you want the system to store the mask?|The masks must be easy to handle |Objective|
+
 
 ## 1.2 Basic Survey and requirements
 
@@ -39,9 +40,12 @@ decided to have an organized mask vending machine
 |-----|----------|
 |1|Machine should be automatic|
 |2|Machine should be portable|
-|3|Machine should be easy to use|
+|3|Machine should be built for public use|
 |4|Machine should be user friendly |
-|5|The masks stored in the machine must be easy to handle|
+|5|Machine should vend free masks|
+|6|Machine will be used in offices and hospitals|
+|7|The masks stored in the machine must be easy to handle|
+
 
 ### Problem definition 1.1:-
  Design a vending machine, which can automatically vend masks, it should be portable and user-friendly.
@@ -60,9 +64,11 @@ Design a vending machine, which can automatically vend masks, it should be porta
 ## 1.5 Establish Functions
 |SI.No|Functions|
 |-----|---------|
-|1|It should vend different kinds of given masks|
-|2|It should alert when the stack of masks is empty|
-|3|It should vend as many masks as user inputs|
+|1|It should be a mask vending machine|
+|2|It should vend different kinds of given masks|
+|3|It should alert when the stack of masks is empty|
+|4|It should vend as many masks as user inputs|
+|5|It should accept coins|
 
  
 ### problem definition 1.3:-
