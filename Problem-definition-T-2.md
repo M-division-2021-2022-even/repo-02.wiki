@@ -42,7 +42,7 @@ decided to have an organized mask vending machine
 |2|Machine should be portable|
 |3|Machine should be built for public use|
 |4|Machine should be user friendly |
-|5|Machine should vend free masks|
+|5|Mask vending should be free|
 |6|Machine will be used in offices and hospitals|
 |7|The masks stored in the machine must be easy to handle|
 
