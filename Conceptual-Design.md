@@ -14,7 +14,10 @@
 |10|Detecting the coins |
 ## 2.2 Function Tree 
 ![image](https://user-images.githubusercontent.com/105208992/169705794-cae6508b-f144-42b3-980d-cfa09c0f1227.png)
-## 2.3 Function clustering 
+## 2.3 Function clustering
+![Screenshot (8)](https://user-images.githubusercontent.com/105208992/171153384-840e3fcf-5d5c-4fd7-9e09-87158676c88c.png)
+
+ 
 ![Screenshot (5)](https://user-images.githubusercontent.com/105208992/170940263-69a893c0-632c-4127-9270-ed7e97acf5a6.png)
 
 ## 2.4 Sub Systems Identified 
