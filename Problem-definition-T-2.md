@@ -11,8 +11,8 @@ decided to have an organized mask vending machine
 |2|What should be the size of the machine?|1.5ft*1.5ft*1.5ft|Constraint|
 |3|What kind of vending machine|Mask vending machine|Objective|
 |4|Would you prefer an automatic or semi-automatic machine?|Automatic|Objectives|
-|5|what should be the Weight of the machine|It must be potrtable|Objective|
-|6|vending machine should be made for Personal use or Public use|Public use|Objective|
+|5|What should be the Weight of the machine|It must be potrtable|Objective|
+|6|Vending machine should be made for Personal use or Public use|Public use|Objective|
 |7|Where will be machine placed|Near reception/lobby|Objective|
 |8|How many masks should the machine store?|30|Constrinat|
 |9|Would you like to receive an alert after the mask is dispenced?|Yes|Function|
@@ -31,7 +31,7 @@ decided to have an organized mask vending machine
 |-----|------------------------|------------| 
 |1|Weight of machine|It should be easy to handle and mentain|
 |2|Number of masks it should store|30-50|
-|3|number of masks it should vend|As many user inputs|
+|3|Number of masks it should vend|As many user inputs|
 |4|Materials to be used|Materials used to build, Must be lightweight And Durable.|
 
 
@@ -44,7 +44,7 @@ decided to have an organized mask vending machine
 |4|Machine should be user friendly|
 |5|Mask vending should be free|
 |6|Machine will be used in offices and hospitals|
-|7|storing/refilling mechanism should be easy|
+|7|Storing/refilling mechanism should be easy|
 
 
 ### Problem definition 1.1:-
