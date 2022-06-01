@@ -115,19 +115,19 @@
 | |Machine should be automatic|0|similar to design_1|
 | |Machine will be used in offices and hospitals|0|similar to design_1|
 ### Interaction details
-|Mask Handling Unit|Coin Handling Unit|Input output indications|
+|Mask Handling Unit|Coin Handling Unit|Indications Unit|
 |------------------|------------------|------------------------|
 |Spatial| | |
 |Data|Yes|Yes|
 |Material| | |
 
-|Coin Handling Unit|Mask Handling Unit|Input output indications|
+|Coin Handling Unit|Mask Handling Unit|Indications Unit|
 |------------------|------------------|------------------------|
 |Spatial| | |
 |Data|Yes|Yes|
 |Material| | |
 
-|Input output indications|Mask Handling Unit|Coin Handling Unit|
+|Indications Unit|Mask Handling Unit|Coin Handling Unit|
 |------------------|------------------|------------------------|
 |Spatial| | |
 |Data|Yes|Yes|
