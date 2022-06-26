@@ -1,7 +1,8 @@
 # 3-D Model 
+![WhatsApp Image 2022-06-26 at 7 44 20 PM](https://user-images.githubusercontent.com/105208992/175819269-fa30f675-e307-4a8a-bae1-0a986a536694.jpeg)
 
 # Circuit Diagram 
-   
+  
 ![Screenshot (26)](https://user-images.githubusercontent.com/105208992/175815496-2253e051-150b-477d-904a-b4a7d5093273.png)
  ## Mask Vending Unit 
 ![Screenshot (38)](https://user-images.githubusercontent.com/105208992/175815602-81ac4047-cdb1-42ba-9f61-f0d4181d6285.png)
@@ -11,7 +12,7 @@
 ![Screenshot (40)](https://user-images.githubusercontent.com/105208992/175815676-a116ad4f-7305-49ac-bada-6de07348f9ca.png)
 
 # Bill Of Materials 
-![Screenshot (42)](https://user-images.githubusercontent.com/105208992/175815879-6c69c53c-c4ff-4e19-a0c2-16ca8950beea.png)
+![Screenshot (46)](https://user-images.githubusercontent.com/105208992/175819444-691b3e6a-c54d-428f-a1ef-b4eb9a1e26d5.png)
 
 # Flowchart
 ![Screenshot (35)](https://user-images.githubusercontent.com/105208992/175815697-4fd9821f-26c6-42d1-bc14-62f8b9d09800.png)
@@ -19,3 +20,46 @@
 ![Screenshot (37)](https://user-images.githubusercontent.com/105208992/175815731-964ae1d3-8f1c-448b-8d29-1688e7f9d9cc.png)
 
 # Power sizing and Motor sizing 
+F=M*mu
+
+where F : force
+
+M : mass
+
+T = F * D * Factor of safety
+
+where T : torque
+
+D : perpendicular distance
+
+  F=0.05*0.5*9.8
+
+   =0.245 kg
+
+T(1)=(D)*(F)*(factor of safety)
+ 
+    =0.245*10*1.5
+
+    =3.6kgcm
+
+T(2)=(D)*(F)*(factor of safety)
+
+    =0.245*12.5*1.5
+
+    =4.59 kgcm 
+
+T(3)=(D)*(F)*(factor of safety)
+
+    =0.245*12.5*1.5
+
+    =4.59 kgcm 
+
+We need a stepper motor providing us with the torque of 3.6 kgcm and 4.59 kgcm . We chose 28BYJ-48 Stepper Motor.
+
+It requires about 240 mA of current.
+
+I=(240*3)*(1.2)(factor of safety)
+
+ =864 mA
+
+We require an adaptor of 5V and 1A specification.
