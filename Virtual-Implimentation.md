@@ -17,8 +17,9 @@
 ![Screenshot (26)](https://user-images.githubusercontent.com/105208992/175815496-2253e051-150b-477d-904a-b4a7d5093273.png)
  ## Mask Vending Unit 
 ![Screenshot (38)](https://user-images.githubusercontent.com/105208992/175815602-81ac4047-cdb1-42ba-9f61-f0d4181d6285.png)
-## Coin Storing Unit 
-![Screenshot (39)](https://user-images.githubusercontent.com/105208992/175815633-1141b269-95f4-4889-9738-38d5e9b1afcc.png)
+## Mask Dispensing and Coin Storing Unit 
+![Screenshot (50)](https://user-images.githubusercontent.com/105208992/175913767-13ac4b70-6fed-481b-9e9b-5d7eb9aa00d7.png)
+
 ## Display Unit 
 ![Screenshot (40)](https://user-images.githubusercontent.com/105208992/175815676-a116ad4f-7305-49ac-bada-6de07348f9ca.png)
 
