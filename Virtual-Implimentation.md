@@ -1,5 +1,5 @@
 # 3-D Model 
-![Screenshot (175)](https://user-images.githubusercontent.com/104886891/175892944-2a570556-f355-4b32-8383-9efe535f06f7.png)
+![Screenshot (181)](https://user-images.githubusercontent.com/104886891/175925062-f69e25b3-b750-4778-ac93-2615e052fc67.png)
 ## Mask vending unit 
 ![WhatsApp Image 2022-06-21 at 9 41 53 PM](https://user-images.githubusercontent.com/104886891/175891593-0c8739d6-8380-45af-9504-60a0477569c1.jpeg)
 ## Coin storing unit 
@@ -36,7 +36,7 @@
 ![Screenshot (76)](https://user-images.githubusercontent.com/105208992/175923855-c60d02dd-be57-47ce-8aa6-5011963561f6.png)
 ![Screenshot (70)](https://user-images.githubusercontent.com/105208992/175921362-657698bf-ae52-4b3e-8f16-483c14b7310c.png)
 
-# Power sizing and Motor sizing 
+# Motor sizing 
 F=M*mu
 
 where F : force
@@ -47,9 +47,11 @@ T = F * D * Factor of safety
 
 where T : torque
 
+Mu : Co-efficient of friction = 0.5
+
 D : perpendicular distance
 
-  F=0.05*0.5*9.8
+  F=(0.05)(0.5)(9.8)
 
    =0.245 kg
 
@@ -65,11 +67,6 @@ T(2)=(D)*(F)*(factor of safety)
 
     =4.59 kgcm 
 
-T(3)=(D)*(F)*(factor of safety)
-
-    =0.245*12.5*1.5
-
-    =4.59 kgcm 
 
 We need a stepper motor providing us with the torque of 3.6 kgcm and 4.59 kgcm . We chose 28BYJ-48 Stepper Motor.
 
