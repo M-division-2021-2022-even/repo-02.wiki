@@ -32,9 +32,9 @@
 ![Screenshot (173)](https://user-images.githubusercontent.com/104886891/175892539-ebadb3f7-f608-4620-b98f-a5c64e1410d0.png)
 
 # Flowchart
-![Screenshot (35)](https://user-images.githubusercontent.com/105208992/175815697-4fd9821f-26c6-42d1-bc14-62f8b9d09800.png)
-![Screenshot (36)](https://user-images.githubusercontent.com/105208992/175815713-6061c8fb-0fdd-4794-806d-15d782693cd5.png)
-![Screenshot (37)](https://user-images.githubusercontent.com/105208992/175815731-964ae1d3-8f1c-448b-8d29-1688e7f9d9cc.png)
+![Screenshot (72)](https://user-images.githubusercontent.com/105208992/175924918-53860be5-e42d-4031-a4ba-3a70a2c5ae79.png)
+![Screenshot (76)](https://user-images.githubusercontent.com/105208992/175923855-c60d02dd-be57-47ce-8aa6-5011963561f6.png)
+![Screenshot (70)](https://user-images.githubusercontent.com/105208992/175921362-657698bf-ae52-4b3e-8f16-483c14b7310c.png)
 
 # Power sizing and Motor sizing 
 F=M*mu
