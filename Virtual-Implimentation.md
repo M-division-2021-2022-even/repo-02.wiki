@@ -1,9 +1,9 @@
 # 3-D Model 
-![WhatsApp Image 2022-06-26 at 7 44 20 PM](https://user-images.githubusercontent.com/105208992/175819269-fa30f675-e307-4a8a-bae1-0a986a536694.jpeg)
+![Screenshot (175)](https://user-images.githubusercontent.com/104886891/175892944-2a570556-f355-4b32-8383-9efe535f06f7.png)
 ## Mask vending unit 
 ![WhatsApp Image 2022-06-21 at 9 41 53 PM](https://user-images.githubusercontent.com/104886891/175891593-0c8739d6-8380-45af-9504-60a0477569c1.jpeg)
 ## Coin storing unit 
-![Screenshot (163)](https://user-images.githubusercontent.com/104886891/175887956-1f2a8ca9-d80f-4b13-a9d1-b9e35fffdd56.png)
+![Screenshot (177)](https://user-images.githubusercontent.com/104886891/175893146-f0aee484-a167-4e35-9920-c4efd0747160.png)
 ## Display unit
  
 ![Screenshot (169)](https://user-images.githubusercontent.com/104886891/175890808-e7418e04-f6a2-4ccb-84b0-89b9dd3c00f8.png)
@@ -21,7 +21,12 @@
 ![Screenshot (40)](https://user-images.githubusercontent.com/105208992/175815676-a116ad4f-7305-49ac-bada-6de07348f9ca.png)
 
 # Bill Of Materials 
-![Screenshot (48)](https://user-images.githubusercontent.com/105208992/175891065-370f67d1-1c1c-4237-86f9-72b46a3b4e47.png)
+![Screenshot (48)](https://user-images.githubusercontent.com/105208992/175891065-370f67d1-1c1c-4237-86f9-72b46a3b4e47.png) 
+
+## Mechanical components
+
+![Screenshot (172)](https://user-images.githubusercontent.com/104886891/175892505-4681a653-4ced-45ad-896b-6239a8e65a8a.png)
+![Screenshot (173)](https://user-images.githubusercontent.com/104886891/175892539-ebadb3f7-f608-4620-b98f-a5c64e1410d0.png)
 
 # Flowchart
 ![Screenshot (35)](https://user-images.githubusercontent.com/105208992/175815697-4fd9821f-26c6-42d1-bc14-62f8b9d09800.png)
