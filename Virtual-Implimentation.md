@@ -72,6 +72,8 @@ T(3)=(D)*(F)*(factor of safety)
 
 We need a stepper motor providing us with the torque of 3.6 kgcm and 4.59 kgcm . We chose 28BYJ-48 Stepper Motor.
 
+## Adaptor sizing 
+
 The stepper motor requires about 240 mA of current and 5V of volatge.
 
 Total current for stepper motors = (240)(2)
