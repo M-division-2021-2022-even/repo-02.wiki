@@ -72,10 +72,31 @@ T(3)=(D)*(F)*(factor of safety)
 
 We need a stepper motor providing us with the torque of 3.6 kgcm and 4.59 kgcm . We chose 28BYJ-48 Stepper Motor.
 
-It requires about 240 mA of current.
+The stepper motor requires about 240 mA of current and 5V of volatge.
 
-I=(240*3)*(1.2)(factor of safety)
+Total current for stepper motors = (240)(2)
 
- =864 mA
+IR sensor requires 20mA of current.
+
+Total current for IR sensor = (20)(4)
+
+LED Display requires 5mA of current.
+
+Total current for LED display = (5)(1)
+
+Arduino keypad requires 1mA of current.
+
+Total current for Arduino keypad= (1)(1)
+
+
+I=(240)(2)+(5)(1)+(20)(4)+(1)(1)
+
+ = 566mA
+
+Total current required = I * (factor of safety)
+
+                       = (566)(1.2)
+
+                       = 679.2mA
 
 We require an adaptor of 5V and 1A specification.
