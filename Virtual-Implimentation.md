@@ -7,6 +7,8 @@
 ## Display unit
  
 ![Screenshot (169)](https://user-images.githubusercontent.com/104886891/175890808-e7418e04-f6a2-4ccb-84b0-89b9dd3c00f8.png)
+## Working mechanism
+![Screenshot (178)](https://user-images.githubusercontent.com/104886891/175893586-c6d47554-726c-4dff-b4ee-e1d3dadc48e0.png)
 
 
 
