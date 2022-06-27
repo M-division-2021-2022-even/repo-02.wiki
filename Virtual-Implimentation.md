@@ -21,7 +21,7 @@
 ![Screenshot (40)](https://user-images.githubusercontent.com/105208992/175815676-a116ad4f-7305-49ac-bada-6de07348f9ca.png)
 
 # Bill Of Materials 
-![Screenshot (46)](https://user-images.githubusercontent.com/105208992/175819444-691b3e6a-c54d-428f-a1ef-b4eb9a1e26d5.png)
+![Screenshot (48)](https://user-images.githubusercontent.com/105208992/175891065-370f67d1-1c1c-4237-86f9-72b46a3b4e47.png)
 
 # Flowchart
 ![Screenshot (35)](https://user-images.githubusercontent.com/105208992/175815697-4fd9821f-26c6-42d1-bc14-62f8b9d09800.png)
