@@ -51,24 +51,24 @@ Mu : Co-efficient of friction = 0.5
 
 D : perpendicular distance
 
-  F=(0.05)(0.5)(9.8)
+  F=(0.05)(0.5)
 
-   =0.245 kg
+   =0.025 kg
 
 T(1)=(D)*(F)*(factor of safety)
  
-    =0.245*10*1.5
+    =0.025*5*1.5
 
-    =3.6kgcm
+    =0.1875 kgcm 
 
 T(2)=(D)*(F)*(factor of safety)
 
-    =0.245*12.5*1.5
+    =0.025*6*1.5
 
-    =4.59 kgcm 
+    =0.225 kgcm 
 
 
-We need a stepper motor providing us with the torque of 3.6 kgcm and 4.59 kgcm . We chose 28BYJ-48 Stepper Motor.
+We need a stepper motor providing us with the torque of 0.1875 kgcm and 0.225 kgcm . We chose 28BYJ-48 Stepper Motor.
 
 ## Adaptor sizing 
 
