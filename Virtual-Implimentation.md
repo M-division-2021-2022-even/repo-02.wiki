@@ -14,7 +14,7 @@
 
 # Circuit Diagram 
   
-![Screenshot (26)](https://user-images.githubusercontent.com/105208992/175815496-2253e051-150b-477d-904a-b4a7d5093273.png)
+![Screenshot (80)](https://user-images.githubusercontent.com/105208992/176358937-86dd4acf-649a-425b-8b81-3c8c8a546793.png)
  ## Mask Vending Unit 
 ![Screenshot (38)](https://user-images.githubusercontent.com/105208992/175815602-81ac4047-cdb1-42ba-9f61-f0d4181d6285.png)
 ## Mask Dispensing and Coin Storing Unit 
